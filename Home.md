@@ -114,7 +114,7 @@ You can use the following chart types:
 
 Be careful with column names! They MUST be written exactly in the way you wrote them in your SQL statement (case sensitive).
 
-If you have trouble using the individual chart types try one these hints:
+If you have trouble using the individual chart types try one of these hints:
 - did you use exactly the column name like in your SQL statement?
 - does your column name contain SPACES? - If yes: Replace them in your SQL statement and in your individual chart type list with "`_`". Space is not allowed in this syntax. If you use "`_`" in column names, the plugin will translate it to space in the user interface.
 - did you use one of the listed chart types and wrote it correctly?
