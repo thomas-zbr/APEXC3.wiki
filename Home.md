@@ -9,15 +9,12 @@ NOTE: You have to select a region template which contains a region ID!
 ### Define Source
 If you have the Oracle demo tables installed, you can use the following SQL statement to create a demo chart with two values:
 
-`select `
-
-  `CUSTOMER_ID`
-`, sum(ORDER_TOTAL) as "Customer_Total_Orders"`
-`, avg(ORDER_TOTAL) as "Customer_Avg_Orders"`
-
-`from DEMO_ORDERS`
-
-`group by CUSTOMER_ID order by 2 desc`
+`select 
+  CUSTOMER_ID
+, sum(ORDER_TOTAL) as "Customer_Total_Orders"
+, avg(ORDER_TOTAL) as "Customer_Avg_Orders"
+from DEMO_ORDERS
+group by CUSTOMER_ID order by 2 desc`
 
 ### Customize Plugin Settings
 The final page in this creation wizard contains a lot of adjustments for your new region. Most of them can be changed as you want. Some of them are a bit tricky. If you want to know what is this setting for, click on the label to open a modal help dialog.
